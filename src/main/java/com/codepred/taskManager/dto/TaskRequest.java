@@ -11,6 +11,6 @@ public record TaskRequest(
         String title,
         String description,
         @NotNull(message = "Status required")
-        Status taskStatus
+        Status status
 ) {
 }

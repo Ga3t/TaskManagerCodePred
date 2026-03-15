@@ -1,3 +1,24 @@
 spring:
   application:
     name: taskManager
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/tododb
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+    jpa:
+      database-platform: org.hibernate.dialect.PostgreSQLDialect
+      hibernate:
+        ddl-auto: update
+        show-sql: true
+        properties:
+          hibernate:
+            format_sql: true
+
+springdoc:
+      api-docs:
+          path: /api-docs
+      swagger-ui:
+          path: /swagger-ui.html

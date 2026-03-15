@@ -3,7 +3,7 @@ package com.codepred.taskManager.models;
 
 import jakarta.persistence.*;
 
-import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 @Entity
 public class TaskEntity {
@@ -23,8 +23,8 @@ public class TaskEntity {
     @Enumerated(EnumType.STRING)
     private Status status;
 
-    @Column(name = "created_At", nullable = false)
-    private LocalDate createdAt;
+    @Column(name = "created_at", nullable = false)
+    private LocalDateTime createdAt;
 
     public Long getId() {
         return id;
@@ -58,11 +58,11 @@ public class TaskEntity {
         this.status = status;
     }
 
-    public LocalDate getCreatedAt() {
+    public LocalDateTime getCreatedAt() {
         return createdAt;
     }
 
-    public void setCreatedAt(LocalDate createdAt) {
+    public void setCreatedAt(LocalDateTime createdAt) {
         this.createdAt = createdAt;
     }
 }
